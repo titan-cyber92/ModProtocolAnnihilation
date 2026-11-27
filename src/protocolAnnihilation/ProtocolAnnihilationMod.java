@@ -2,6 +2,7 @@ package protocolAnnihilation;
 
 import arc.*;
 import arc.util.*;
+import mindustry.Vars;
 import mindustry.game.EventType.*;
 import mindustry.mod.*;
 import mindustry.ui.dialogs.*;
@@ -26,6 +27,8 @@ public class ProtocolAnnihilationMod extends Mod{
 
     @Override
     public void loadContent(){
+        var mod = Vars.mods.locateMod("mod-protocol-annihilation");
+        mod.meta.description = "@mod-protocol-annihilation.description";
         Log.info("Loading some example content.");
     }
 

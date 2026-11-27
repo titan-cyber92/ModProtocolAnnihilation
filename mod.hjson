@@ -3,7 +3,7 @@ name: "mod-protocol-annihilation"
 author: "You"
 main: "protocolAnnihilation.ProtocolAnnihilationMod"
 description: "A Mindustry Java mod template."
-version: 1.0.0
+version: 0.0.1
 minGameVersion: 160.8
 java: true
 hideBrowser: true
