@@ -2,7 +2,7 @@ displayName: "Java Mod Template"
 name: "mod-protocol-annihilation"
 author: "You"
 main: "protocolAnnihilation.ProtocolAnnihilationMod"
-description: "A Mindustry Java mod template."
+description: "Adds a new company"
 version: 0.0.1
 minGameVersion: 160.8
 java: true

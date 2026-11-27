@@ -28,7 +28,8 @@ public class ProtocolAnnihilationMod extends Mod{
     @Override
     public void loadContent(){
         var mod = Vars.mods.locateMod("mod-protocol-annihilation");
-        mod.meta.description = "@mod-protocol-annihilation.description";
+
+        mod.meta.description = String.join("", mod.meta.description, "\n\n", "@mod-protocol-annihilation.description");
         Log.info("Loading some example content.");
     }
 
