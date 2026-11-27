@@ -3,7 +3,7 @@ name: "mod-protocol-annihilation"
 author: "You"
 main: "protocolAnnihilation.ProtocolAnnihilationMod"
 description: "Adds a new company"
-version: 0.0.1
+version: 0.0.2
 minGameVersion: 160.8
 java: true
 hideBrowser: true
