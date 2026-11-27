@@ -6,6 +6,7 @@ import mindustry.Vars;
 import mindustry.game.EventType.*;
 import mindustry.mod.*;
 import mindustry.ui.dialogs.*;
+import protocolAnnihilation.content.ProtocolAnnihilationContent;
 
 public class ProtocolAnnihilationMod extends Mod{
 
@@ -30,7 +31,8 @@ public class ProtocolAnnihilationMod extends Mod{
         var mod = Vars.mods.locateMod("mod-protocol-annihilation");
 
         mod.meta.description = String.join("", mod.meta.description, "\n\n", "@mod-protocol-annihilation.description");
-        Log.info("Loading some example content.");
+
+        ProtocolAnnihilationContent.loadContent();
     }
 
 }
